@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UCALL - Webinar AI Call Agent </title>
+  <link rel="icon" type="image/svg+xml" href="Logo (no text).png" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom gradients and container sizing for a polished landing look */
+    :root{
+      --card-bg: rgba(255,255,255,0.04);
+    }
+    body{
+      background: linear-gradient(180deg,#081129 0%, #061426 50%, #04101f 100%);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    /* Subtle glass card */
+    .glass {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.015));
+      border: 1px solid rgba(255,255,255,0.04);
+      backdrop-filter: blur(8px) saturate(120%);
+    }
+    /* Timeline marker */
+    .timeline::before{
+      content: '';
+      position: absolute;
+      left: 22px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg,#2dd4bf,#60a5fa);
+      border-radius: 2px;
+      transform: translateX(-50%);
+    }
+  </style>
+</head>
+<body>
+  <main class="min-h-screen flex items-center justify-center p-6">
+    <section class="w-full max-w-3xl mx-auto">
+      <div class="glass rounded-2xl p-6 sm:p-8 shadow-xl ring-1 ring-black/20">
+        <div class="text-center">
+          <h1 class="text-white text-2xl sm:text-3xl font-semibold leading-tight">
+            Webinar: AI Call Agent - Nâng cấp tổng đài gọi tự động với Chat GPT & Gemini
+          </h1>
+        </div>
+
+        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6 items-stretch">
+          <div class="sm:col-span-1 flex">
+            <div class="bg-gradient-to-r from-slate-800/60 to-slate-900/40 p-5 rounded-lg border border-white/5 h-full flex flex-col justify-between">
+              <h2 class="text-cyan-300 font-semibold text-sm flex items-center">📍 THÔNG TIN WEBINAR:</h2>
+
+              <div class="mt-4 text-slate-200 text-sm space-y-3 leading-relaxed">
+                <div>Thời gian: 14h30 - 16h00 | Thứ năm ngày 28/5/2026</div>
+                <div>Hình thức: Online qua Google Meet</div>
+                <div>Tham gia Miễn phí</div>
+              </div>
+
+              <div class="mt-6">
+                <a href="https://meet.google.com/tge-cwha-ucd" target="_blank" rel="noopener" class="inline-block w-full sm:w-auto text-center px-6 py-3 bg-gradient-to-r from-cyan-500 to-blue-500 hover:from-cyan-400 hover:to-blue-400 text-white font-semibold rounded-lg shadow-md focus:outline-none focus:ring-2 focus:ring-cyan-300">
+                  Tham gia ngay
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="sm:col-span-1 flex items-center justify-center">
+            <div class="w-full glass rounded-xl overflow-hidden text-center border border-white/5 h-full">
+              <img src="/20260522-092244.png" alt="uCall Webinar AI Call Agent" class="w-full h-full rounded-none object-cover">
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <div class="glass rounded-xl p-6 border border-white/6">
+            <h3 class="text-slate-100 font-semibold">Agenda:</h3>
+
+            <div class="mt-4 relative timeline pl-12">
+              <div class="space-y-6">
+                <div class="relative">
+                  <div class="ml-2 text-slate-200"><span class="font-semibold">Opening</span></div>
+                </div>
+
+                <div class="relative">
+                  <div class="ml-2 text-slate-200"><span class="font-semibold">Keynote 1:</span> AI Call Agent & sự thay đổi trong mô hình telesale</div>
+                </div>
+
+                <div class="relative">
+                  <div class="ml-2 text-slate-200"><span class="font-semibold">Keynote 2:</span> Bản đồ ứng dụng AI Call Agent trong các ngành nghề</div>
+                </div>
+
+                <div class="relative">
+                  <div class="ml-2 text-slate-200"><span class="font-semibold">Keynote 3:</span> Live Demo - Các use case telesale bằng AI Call Agent cho Bất động sản, Giáo dục, Tài chính, Bán lẻ, Dịch vụ</div>
+                </div>
+
+                <div class="relative">
+                  <div class="ml-2 text-slate-200"><span class="font-semibold">Discussion</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+</body>
+</html>
